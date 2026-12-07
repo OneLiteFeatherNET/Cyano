@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.9](https://github.com/OneLiteFeatherNET/Cyano/compare/0.7.8...0.7.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.minestom:minestom to v2026.12.05a-26.2 ([3067da9](https://github.com/OneLiteFeatherNET/Cyano/commit/3067da9938727e00686ec24dbf84e6e8fc9e2a1f))
+
 ## [0.7.8](https://github.com/OneLiteFeatherNET/Cyano/compare/0.7.7...0.7.8) (2026-10-08)
 
 
