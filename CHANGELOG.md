@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.8.0](https://github.com/OneLiteFeatherNET/Cyano/compare/0.7.9...0.8.0) (2026-12-07)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** update Minestom to 26.3 ([#136](https://github.com/OneLiteFeatherNET/Cyano/issues/136))
+
+### Features
+
+* **deps:** update Minestom to 26.3 ([#136](https://github.com/OneLiteFeatherNET/Cyano/issues/136)) ([31e7aa9](https://github.com/OneLiteFeatherNET/Cyano/commit/31e7aa940f99ca054138b92072009c35a9c4c18e))
+
 ## [0.7.9](https://github.com/OneLiteFeatherNET/Cyano/compare/0.7.8...0.7.9) (2026-12-07)
 
 
