@@ -85,4 +85,8 @@ public final class TestUtils {
         return formattedString.toString().trim();
     }
 
+    private TestUtils() {
+        // Utility class requires no instantiation
+    }
+
 }
