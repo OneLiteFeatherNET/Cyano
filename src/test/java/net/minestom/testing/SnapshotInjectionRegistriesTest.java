@@ -1,7 +1,6 @@
 package net.minestom.testing;
 
 import net.minestom.server.registry.Registries;
-import net.minestom.testing.RegistriesTest;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
