@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.9.0](https://github.com/OneLiteFeatherNET/Cyano/compare/0.8.1...0.9.0) (2026-12-19)
+
+
+### Features
+
+* **deps:** update Minestom to version 2026.12.17a-26.4.1 ([2bb9c3c](https://github.com/OneLiteFeatherNET/Cyano/commit/2bb9c3c1c62ea99194e3b1512b01048b928d5e1f))
+
+
+### Miscellaneous Chores
+
+* release 0.9.0 ([0f7f08e](https://github.com/OneLiteFeatherNET/Cyano/commit/0f7f08e228477aaf32fae4b8aa34227088da0c1c))
+
 ## [0.8.1](https://github.com/OneLiteFeatherNET/Cyano/compare/0.8.0...0.8.1) (2026-12-08)
 
 
