@@ -7,7 +7,7 @@ dependencyResolutionManagement {
 
     versionCatalogs {
         create("libs") {
-            version("minestom", "2026.12.07b-26.3")
+            version("minestom", "2026.12.17a-26.4.1")
             version("junit", "6.1.3")
 
             library("minestom","net.minestom", "minestom").versionRef("minestom")
